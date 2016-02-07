@@ -1,0 +1,9 @@
+Welcome to the nd_agile_pbl wiki!
+
+* レンタルPCのセットアップ
+- BIOS
+  - Intel Virtualization Technology を有効にしておく
+- Windows
+  - VirtualBox
+  - Vagrant
+  - GitBash
