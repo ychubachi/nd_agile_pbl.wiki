@@ -12,3 +12,4 @@ Welcome to the nd_agile_pbl wiki!
 - Product Backlog Sheet
 - Sprint Backlog Sheet
 - Timebox Sheet
+- Google Documentで用意する
