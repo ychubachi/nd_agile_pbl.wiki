@@ -13,3 +13,6 @@ Welcome to the nd_agile_pbl wiki!
 - Sprint Backlog Sheet
 - Timebox Sheet
 - Google Documentで用意する
+* VagrantのBoxファイル
+- さくらで公開する（AWSではなく）
+- CentOSで作る
