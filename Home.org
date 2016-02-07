@@ -7,6 +7,7 @@ Welcome to the nd_agile_pbl wiki!
   - VirtualBox
   - Vagrant
   - GitBash
+    - ショートカットをディスクトップに
   - その他
 * ワークシート
 - Product Backlog Sheet
