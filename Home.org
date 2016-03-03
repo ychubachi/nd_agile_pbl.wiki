@@ -16,8 +16,8 @@ Welcome to the nd_agile_pbl wiki!
 3. 改めて代表者のリポジトリをclone
   $ git clone 【代表者のアカウント】/sinatra_enpit
 4. チームで機能追加（htmlファイルを追加）
-  4-1 branchの作成、ファイル作成、addしてcommitしてpush
-  4-2 *ブラウザから* プルリクエスト（宛先を代表者のリポジトリに）
+4-1 branchの作成、ファイル作成、addしてcommitしてpush
+4-2 *ブラウザから* プルリクエスト（宛先を代表者のリポジトリに）
 
 * レンタルPCのセットアップ
 - BIOS
