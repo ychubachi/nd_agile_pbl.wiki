@@ -1,5 +1,22 @@
 Welcome to the nd_agile_pbl wiki!
 
+* Sinatra演習の手順（個人）
+1. ブラウザでfork
+2. クローンする
+  $ git clone 【GitHubのアカウント】/sinatra_enpit
+3. ローカル環境（仮想環境内）での動作確認
+  $ ruby hello.rb -o 0.0.0.0 -p 3000
+4. Herokuで動かしてみる
+
+* Sinatra演習の手順（グループ）
+　チームで「sinatra_enpit」に機能追加
+1. 代表者一人のレポジトリに他のメンバーを
+  「Collaborator」として追加
+2. 他のメンバーはローカルのリポジトリを一旦削除
+3. 改めて代表者のリポジトリをclone
+  $ git clone 【代表者のアカウント】/sinatra_enpit
+4. チームで機能追加（htmlファイルを追加）
+
 * レンタルPCのセットアップ
 - BIOS
   - Intel Virtualization Technology を有効にしておく
