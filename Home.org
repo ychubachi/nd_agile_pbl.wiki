@@ -4,7 +4,7 @@
 - [[https://urus.herokuapp.com][Heroku]]
 ** チーム: SNA
 - [[https://github.com/shimurayu/sna][GitHub]]
-- [[https://whispering-peak-19752.herokuapp.com][Heroku]]
+- [[https://whispering-peak-97521.herokuapp.com/][Heroku]]
 
 * Sinatra演習の手順（個人）
 1. ブラウザでfork
