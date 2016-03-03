@@ -5,6 +5,9 @@
 ** チーム: SNA
 - [[https://github.com/shimurayu/sna][GitHub]]
 - [[https://whispering-peak-97521.herokuapp.com/][Heroku]]
+** チーム: （法人）
+- [[https://github.com/shimurayu/sna][GitHub]]
+- [[https://floating-brook-35059][Heroku]]
 
 * Sinatra演習の手順（個人）
 1. ブラウザでfork
