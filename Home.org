@@ -6,7 +6,7 @@
 - [[https://github.com/shimurayu/sna][GitHub]]
 - [[https://whispering-peak-97521.herokuapp.com/][Heroku]]
 ** チーム: （法人）
-- [[https://github.com/shimurayu/sna][GitHub]]
+- [[https://github.com/shimizuno/michelin][GitHub]]
 - [[https://floating-brook-35059.herokuapp.com/][Heroku]]
 
 * Sinatra演習の手順（個人）
