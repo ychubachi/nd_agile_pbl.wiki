@@ -7,7 +7,7 @@
 - [[https://whispering-peak-97521.herokuapp.com/sna_yoyaku.html][Heroku]]
 ** チーム: （法人）
 - [[https://github.com/shimizuno/michelin][GitHub]]
-- [[https://floating-brook-35059.herokuapp.com/Search.html][Heroku]]
+- [[https://houjin.herokuapp.com/Search.html][Heroku]]
 
 * Sinatra演習の手順（個人）
 1. ブラウザでfork
